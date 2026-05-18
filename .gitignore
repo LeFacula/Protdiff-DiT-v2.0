@@ -4,6 +4,7 @@
 *.ckpt
 *.csv
 *.safetensors
+*.ipynb
 
 # 忽略数据集文件夹(假设数据在 data 目录下)
 data/
@@ -13,6 +14,7 @@ eval/
 baseline/
 ckpt/
 plots/
+tookit/
 wandb*/
 
 # 忽略 Python 缓存
